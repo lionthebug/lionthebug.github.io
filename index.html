@@ -11,6 +11,21 @@ try{if(!matchMedia("(prefers-reduced-motion: reduce)").matches&&sessionStorage.g
 </script>
 <link rel="stylesheet" href="style.css"/>
 <link rel="icon" href="favicon.svg" type="image/svg+xml"/>
+<style>
+/* Featured TryHackMe capability milestone */
+#achievements .capability-card{display:grid;grid-template-columns:minmax(0, .86fr) minmax(0, 1.14fr);gap:clamp(20px,4vw,48px);align-items:center;margin:0 0 15px;padding:clamp(20px,3.5vw,38px);position:relative;isolation:isolate;overflow:hidden;background:radial-gradient(ellipse at 95% 30%,#791b2d59,transparent 63%),linear-gradient(135deg,#151b1a,#170d13);border:1px solid #a33245;border-radius:9px;box-shadow:0 16px 55px #0007,0 0 35px #ee465518}
+#achievements .capability-card::before{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;background:repeating-linear-gradient(0deg,transparent 0,transparent 26px,#f36c6c09 27px,#f36c6c09 28px),repeating-linear-gradient(90deg,transparent 0,transparent 26px,#f36c6c09 27px,#f36c6c09 28px);mask-image:linear-gradient(90deg,#000,transparent 85%)}
+.capability-copy{min-width:0}.capability-copy .event-tag{margin-bottom:12px;color:#f5a5b0}.capability-copy .event-tag span:first-child{background:#ed536123;color:#ffc0c8;border:1px solid #ed53614d}
+#achievements .capability-score{display:block;color:#ff7488;font:800 clamp(70px,10vw,118px)/.92 var(--mono);letter-spacing:-.09em;text-shadow:0 0 28px #ff40565f;margin:5px 0 10px}
+#achievements .capability-copy h3{color:#fff1f3;font-size:clamp(25px,3.5vw,38px);margin:0 0 10px;letter-spacing:-.035em}
+#achievements .capability-copy p{color:#d2b7c0;line-height:1.55;font-size:16px;margin:0 0 18px}
+#achievements .capability-link{color:#ffb8c3;align-self:flex-start}
+.capability-art{display:block;min-width:0;line-height:0;border-radius:7px;overflow:hidden;border:1px solid #ff6c7c63;box-shadow:0 0 35px #d241413a;transition:box-shadow .35s,border-color .35s}
+.capability-art img{display:block;width:100%;height:auto;aspect-ratio:1800/945;object-fit:contain}
+.capability-art:hover,.capability-art:focus-visible{border-color:#ff8b99;box-shadow:0 0 44px #ec3a5266}
+.capability-art:focus-visible{outline:2px solid #ffc0c8;outline-offset:4px}
+@media(max-width:700px){#achievements .capability-card{grid-template-columns:1fr;gap:18px}.capability-copy .event-tag{margin-bottom:14px}#achievements .capability-score{font-size:82px}.capability-art{width:100%}}
+</style>
 </head>
 <body>
 <div class="boot-screen" id="boot-screen" role="dialog" aria-modal="true" aria-labelledby="boot-title" aria-hidden="true"><div class="boot-backdrop" aria-hidden="true"></div><div class="boot-content"><div class="boot-hologram" aria-hidden="true"><div class="holo-object"><div class="holo-projector"><i></i><i></i><i></i></div><div class="holo-beam"></div><div class="holo-assembly"><div class="holo-ring holo-ring-a"></div><div class="holo-ring holo-ring-b"></div><div class="holo-ring holo-ring-c"></div><div class="holo-cube"><i class="holo-face front">L//B</i><i class="holo-face back"></i><i class="holo-face right"></i><i class="holo-face left"></i><i class="holo-face top"></i><i class="holo-face bottom"></i></div><span class="holo-core"></span></div></div></div><h2 id="boot-title">LION<span>//</span>THEBUG</h2><p>Loading portfolio</p><div class="boot-progress" aria-hidden="true"><i></i></div><button type="button" class="boot-skip" id="boot-skip">Skip intro</button></div></div>
@@ -61,6 +76,10 @@ try{if(!matchMedia("(prefers-reduced-motion: reduce)").matches&&sessionStorage.g
 </section>
 <section class="section wrap" id="achievements">
 <div class="section-heading" data-reveal><div><p class="eyebrow accent">// ACHIEVEMENT LOG</p><h2>Proof of the grind<span>.</span></h2></div><p class="heading-note">Competitive milestones &amp; learning recognition.</p></div>
+<article class="achievement-card capability-card" data-reveal id="tryhackme-capability">
+<div class="capability-copy"><div class="event-tag"><span>TRYHACKME</span><span>CAPABILITY SCORE</span></div><span class="capability-score">96</span><h3>Offensive security capability.</h3><p>TryHackMe recognized my capability score of 96. Building hands-on skills through authorized cybersecurity labs and challenges.</p><a class="button-link capability-link" href="https://tryhackme.com/p/lionthebug" target="_blank" rel="noopener noreferrer">View TryHackMe profile</a></div>
+<a class="capability-art" href="tryhackme-capability-96.webp" target="_blank" rel="noopener noreferrer" aria-label="Open original TryHackMe Capability Score achievement image"><img src="tryhackme-capability-96.webp" width="1800" height="945" loading="lazy" decoding="async" alt="TryHackMe achievement for lionthebug displaying a Capability Score of 96 and a glowing red badge"/></a>
+</article>
 <div class="achievements-grid">
 <article class="gold-card" data-reveal><div class="gold-top"><span>TRYHACKME</span><span>21 DEC 2026</span></div><div class="gold-content"><div class="gold-number"><span>#1</span><small>GOLD LEAGUE</small></div><div><h3>First place.</h3><p>TryHackMe Gold League</p><a class="button-link gold-link" href="https://tryhackme.com/lionthebug/badges/gold-league" target="_blank" rel="noopener noreferrer">View official badge</a></div></div><div class="gold-grid" aria-hidden="true"></div></article>
 <article class="achievement-card" data-reveal><div class="event-tag"><span>ICPC</span><span>2025</span></div><h3>Asia Dhaka Regional</h3><p class="achievement-highlight">Honorable Mention</p><p>20 December 2025 · Teesta University · TU_BLOODBORNE, rank 253.</p><button class="text-button" data-open="icpc-2025-honorable">View achievement</button></article>
