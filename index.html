@@ -15,7 +15,7 @@
 <meta property="og:image" content="https://lionthebug.github.io/cinematic-hero.png"/>
 <meta name="twitter:card" content="summary_large_image"/>
 <meta name="robots" content="index,follow"/>
-<script>try{if(matchMedia("(prefers-reduced-motion: reduce)").matches||localStorage.getItem("lion-rain-paused")!=="false")document.documentElement.classList.add("rain-paused","recruiter-mode")}catch{document.documentElement.classList.add("rain-paused","recruiter-mode")}</script>
+<script>(()=>{let paused=false;try{paused=localStorage.getItem("lion-rain-paused")==="true"}catch{}if(paused||matchMedia("(prefers-reduced-motion: reduce)").matches)document.documentElement.classList.add("rain-paused","recruiter-mode")})();</script>
 <link rel="stylesheet" href="style.css"/>
 <link rel="icon" href="favicon.svg?v=lb" type="image/svg+xml"/>
 <style>
@@ -264,7 +264,7 @@ html.recruiter-mode .cine-depth{will-change:auto!important}
 <footer><div class="wrap footer-inner"><div><strong>LION<span class="accent">THEBUG</span></strong><p>MD. Lion Mia · Bangladesh</p></div><span>Built with curiosity. Secured with ethics.</span><div class="footer-actions"><button type="button" class="replay-intro" id="replay-intro">Replay intro</button><a href="#home">Back to top</a></div></div></footer>
 <dialog id="credential-dialog" aria-label="Credential details"><div class="dialog-header"><span class="eyebrow accent">CREDENTIAL ARCHIVE</span><button class="dialog-close" type="button" aria-label="Close credential">×</button></div><div class="dialog-scroll"><img id="dialog-img" alt=""/><div class="dialog-info"><div><span id="dialog-issuer" class="eyebrow"></span><h2 id="dialog-title"></h2><p id="dialog-details"></p></div><a class="btn primary" id="dialog-verify" href="" target="_blank" rel="noopener noreferrer" hidden>Verify on Coursera</a></div></div><div class="dialog-nav"><button class="btn secondary" id="prev-cert">Previous</button><span id="dialog-index"></span><button class="btn secondary" id="next-cert">Next</button></div></dialog>
 <script src="script.js?v=scroll-2" defer></script>
-<script src="cinema.js?v=scroll-2" defer></script>
+<script src="cinema.js?v=cinematic-default-1" defer></script>
 <script src="particles.js?v=scroll-2" defer></script>
 <script src="hologram.js" defer></script>
 <script src="globe.js" defer></script>
