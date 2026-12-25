@@ -14,8 +14,8 @@
   const random = (a,b)=>a+Math.random()*(b-a);
   const clamp = (x)=>Math.max(0,Math.min(1,x));
   const easing = x=>x*x*(3-2*x);
-  let paused = true;
-  try { const saved=localStorage.getItem("lion-rain-paused"); if(saved!==null)paused=saved==="true"; } catch {}
+  let paused = false;
+  try { paused=localStorage.getItem("lion-rain-paused")==="true"; } catch {}
   let cols=[],w=0,h=0,ratio=1,rainFrame=0,last=0,heroAlpha=0,lastScroll=0;
   function resetRain(){
     w=innerWidth; h=innerHeight; ratio=Math.min(devicePixelRatio||1,1);
