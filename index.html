@@ -136,6 +136,17 @@ html.recruiter-mode .cine-depth{will-change:auto!important}
 #achievements .gold-badge-emblem img{position:absolute;max-width:none;width:457.5%;height:auto;left:-181.25%;top:-24.21%;display:block}
 @media(max-width:770px){#achievements .gold-number>.gold-badge-emblem{width:112px}}
 @media(max-width:420px){#achievements .gold-number{align-items:center}#achievements .gold-number>.gold-badge-emblem{width:96px}}
+
+/* Keep cinematic transforms within the viewport without creating a new
+   vertical scrolling ancestor for the sticky hero or changing any effect. */
+html{overflow-x:hidden}
+@supports (overflow-x:clip){
+ html{overflow-x:clip}
+ body:not(.dialog-open){overflow-x:clip}
+ main#home{overflow-x:clip;overflow-y:visible}
+ .holo-cursor{overflow:clip}
+}
+html:has(body.dialog-open){overflow:hidden}
 </style>
 </head>
 <body>
