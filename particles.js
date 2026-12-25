@@ -7,8 +7,9 @@
   const small = matchMedia("(max-width: 770px)");
   let canvas = document.getElementById("cinematic-particles");
   const stage = document.querySelector(".cinematic-atmosphere");
+  const hero=document.querySelector(".hero-scene"),story=document.querySelector(".hero-story");
   if (!canvas || !stage) return;
-  let raf=0,last=0,t=0,renderedAt=0,scrollCam=scrollY,target=scrollY,bank=0,px=0,py=0,tx=0,ty=0;
+  let raf=0,last=0,t=0,renderedAt=0,scrollCam=scrollY,target=scrollY,bank=0,px=0,py=0,tx=0,ty=0,lastScroll=-Infinity;
   let w=innerWidth,h=innerHeight,dpr=1,engine=null,pointerX=0,pointerY=0,oldScroll=scrollY;
   const range=(a,b)=>a+Math.random()*(b-a);
   const clamp=(x,a,b)=>Math.max(a,Math.min(b,x));
@@ -16,7 +17,7 @@
   // Real world-space particles distributed in a deep volume. The same data is
   // used by the GPU renderer and by an equivalent 2D perspective fallback.
   const points=[];
-  for (let i=0;i<340;i++){
+  for (let i=0;i<(small.matches?150:240);i++){
     const side=i%2===0?-1:1;
     points.push([side*range(1.4,18),range(-11,11),range(0,depth),range(0,6.283),(i%13===0?range(2.65,4.1):range(.85,2.4)),Math.random()]);
   }
@@ -158,14 +159,16 @@
     };
   }
   function resize(){
-    w=innerWidth;h=innerHeight;dpr=Math.min(devicePixelRatio||1,small.matches?1:1.5);
+    w=innerWidth;h=innerHeight;dpr=Math.min(devicePixelRatio||1,1);
     canvas.width=Math.ceil(w*dpr);canvas.height=Math.ceil(h*dpr);engine?.resize();
   }
-  function onScroll(){target=scrollY;}
+  function onScroll(){target=scrollY;lastScroll=performance.now();}
   function render(now){
     raf=0;
     if(document.hidden || motion.matches || root.classList.contains("rain-paused")){last=0;return;}
-    const dt=last?Math.min((now-last)/1000,.05):.016;last=now;t+=dt;
+    const interval=now-lastScroll<160?75:(small.matches?50:33);
+    if(renderedAt&&now-renderedAt<interval){raf=requestAnimationFrame(render);return;}
+    const dt=last?Math.min((now-last)/1000,.12):.016;last=now;t+=dt;
     const f=1-Math.exp(-dt*5.6),pointerF=1-Math.exp(-dt*3.8);
     scrollCam+=(target-scrollCam)*f;
     tx+=(pointerX-tx)*pointerF;ty+=(pointerY-ty)*pointerF;
@@ -173,15 +176,13 @@
     const velocity=(scrollCam-oldScroll)/Math.max(dt,.016);oldScroll=scrollCam;
     bank+=(clamp(velocity/30000,-.047,.047)-bank)*(1-Math.exp(-dt*3.8));
     // A subtle luminous flare accompanies the pinned portrait-to-archive shot.
-    const hero=document.querySelector(".hero-scene");
     const p=hero?.style.getPropertyValue("--story-progress");
     const local=Number(p)||0;
-    const story=document.querySelector(".hero-story");
     const visible=story.getBoundingClientRect().bottom>0;
     const burst=visible&&root.classList.contains("motion-3d")?Math.exp(-Math.pow((local-.43)/.14,2))*.66:0;
     // Travel changes with scroll, while dust drifts even at rest.
     const cam={x:px,y:py,time:t,travel:((scrollCam/100)%depth+depth)%depth,roll:bank+Math.sin(t*.15)*.012,speed:clamp(Math.abs(velocity)/2300,0,1),burst};
-    if(now-renderedAt>(small.matches?30:15)){
+    {
       engine?.render(cam);renderedAt=now;
       const page=clamp(scrollCam/Math.max(1,document.documentElement.scrollHeight-h),0,1);
       stage.style.setProperty("--lens-x",((50+px*10+15*Math.sin(page*6))).toFixed(2)+"%");
@@ -192,7 +193,7 @@
     raf=requestAnimationFrame(render);
   }
   function configure(){
-    if(raf)cancelAnimationFrame(raf);raf=0;last=0;
+    if(raf)cancelAnimationFrame(raf);raf=0;last=0;renderedAt=0;
     const stop=document.hidden||motion.matches||root.classList.contains("rain-paused");
     if(stop){stage.classList.add("atmosphere-off");engine?.clear();return;}
     stage.classList.remove("atmosphere-off");
