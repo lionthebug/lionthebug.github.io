@@ -14,21 +14,21 @@
   const random = (a,b)=>a+Math.random()*(b-a);
   const clamp = (x)=>Math.max(0,Math.min(1,x));
   const easing = x=>x*x*(3-2*x);
-  let paused = false;
-  try { paused = localStorage.getItem("lion-rain-paused")==="true"; } catch {}
-  let cols=[],w=0,h=0,ratio=1,rainFrame=0,last=0,heroAlpha=0;
+  let paused = true;
+  try { const saved=localStorage.getItem("lion-rain-paused"); if(saved!==null)paused=saved==="true"; } catch {}
+  let cols=[],w=0,h=0,ratio=1,rainFrame=0,last=0,heroAlpha=0,lastScroll=0;
   function resetRain(){
-    w=innerWidth; h=innerHeight; ratio=Math.min(devicePixelRatio||1,small.matches?1:1.5);
+    w=innerWidth; h=innerHeight; ratio=Math.min(devicePixelRatio||1,1);
     for (const c of [canvas,foreground]) { c.width=Math.ceil(w*ratio); c.height=Math.ceil(h*ratio); }
     cols=[];
     if(!ctx)return;
-    for(let layer=0;layer<2;layer++){
-      const size=layer===0?12:18, step=layer===0?16:29;
+    for(let layer=0;layer<(small.matches?1:2);layer++){
+      const size=layer===0?12:18, step=layer===0?22:40;
       for(let x=random(0,step);x<w;x+=step){
         cols.push({x:x+random(-4,4), y:random(-h,h), size, len:Math.floor(random(layer===0?12:14,layer===0?23:29)), speed:random(layer===0?42:65,layer===0?102:165), layer, phase:Math.floor(random(0,1000)), strength:random(.62,1)});
       }
     }
-    if(reduced.matches||paused)drawRain(0,true);
+    if(!paused&&!reduced.matches)drawRain(0,true);
   }
   function drawRain(dt,staticFrame=false){
     if(!ctx)return;
@@ -51,16 +51,12 @@
       }
     }
     ctx.globalAlpha=1;
-    if(fctx && heroAlpha>.01){
-      fctx.setTransform(1,0,0,1,0,0);
-      fctx.clearRect(0,0,foreground.width,foreground.height);
-      fctx.drawImage(canvas,0,0);
-    }
+    // Foreground canvas is hidden by design; avoid copying full-screen frames.
   }
   function rainLoop(now){
     rainFrame=0;
     if(paused||reduced.matches||document.hidden)return;
-    if(!last||now-last>=38){
+    if(!last||now-last>=(now-lastScroll<160?100:50)){
       drawRain(last?Math.min(.12,(now-last)/1000):.04);
       last=now;
     }
@@ -70,6 +66,7 @@
     if(rainFrame)cancelAnimationFrame(rainFrame);
     rainFrame=0;last=0;
     root.classList.toggle("rain-paused",paused||reduced.matches);
+    root.classList.toggle("cinema-motion",!paused&&!reduced.matches);
     toggle.setAttribute("aria-pressed",String(paused||reduced.matches));
     label.textContent=paused||reduced.matches?"Resume effects":"Pause effects";
     toggle.title=paused||reduced.matches?"Resume ambient effects":"Pause ambient effects";
@@ -77,10 +74,10 @@
     toggle.disabled=reduced.matches;
     if(reduced.matches){label.textContent="Effects paused";toggle.title="Effects paused by reduced-motion preference";toggle.setAttribute("aria-label",toggle.title);}
     else if(!paused&&!document.hidden)rainFrame=requestAnimationFrame(rainLoop);
-    if(paused||reduced.matches)drawRain(0,true);
+    if(paused||reduced.matches)ctx?.clearRect(0,0,w,h);
   }
   toggle.addEventListener("click",()=>{
-    paused=!paused;try{localStorage.setItem("lion-rain-paused",String(paused));}catch{}updateRain();
+    paused=!paused;try{localStorage.setItem("lion-rain-paused",String(paused));}catch{}configure();
   });
   document.addEventListener("visibilitychange",updateRain);
   if(ctx)resetRain();
@@ -95,6 +92,7 @@
     ".shell-left",".shell-window",".contact-card",".footer-inner"
   ].join(",");
   const sections=[...document.querySelectorAll("main > section.section")];
+  const navLinks=[...document.querySelectorAll('nav a[href^="#"]')];
   const items=new Map();
   let queued=false,prev=0,dirty=true;
   const measureTop=el=>{
@@ -118,38 +116,41 @@
     dirty=false;
   }
   function updateAmbient(){
+    const vh=innerHeight,scroll=scrollY,focusLine=vh*.38;
     const hero=document.querySelector(".hero-story").getBoundingClientRect();
-    const heroNew=clamp(hero.bottom/(innerHeight*.75));
-    if(Math.abs(heroNew-heroAlpha)>.01){
-      heroAlpha=heroNew;foreground.style.opacity=String(heroAlpha*.84);
-    }
+    heroAlpha=clamp(hero.bottom/(vh*.75));
+    // Batch reads before writes to avoid repeated layout during scroll.
+    const bounds=sections.map(sec=>({sec,b:sec.getBoundingClientRect()}));
     let nearest=null,nearestDist=Infinity;
-    for(const sec of sections){
-      const b=sec.getBoundingClientRect();
-      const progress=clamp((innerHeight-b.top)/(innerHeight+b.height));
-      sec.style.setProperty("--chapter-progress",progress.toFixed(3));
-      const entrance=easing(clamp((innerHeight-b.top)/(innerHeight*.58)));
-      const exit=easing(clamp((b.bottom-innerHeight*.05)/(innerHeight*.52)));
-      sec.style.setProperty("--chapter-focus",Math.min(entrance,exit).toFixed(3));
-      sec.style.setProperty("--chapter-entry",entrance.toFixed(3));
-      const distance=b.top<=innerHeight*.38&&b.bottom>=innerHeight*.38?0:Math.min(Math.abs(b.top-innerHeight*.38),Math.abs(b.bottom-innerHeight*.38));
+    for(const {sec,b} of bounds){
+      if(!paused&&!reduced.matches&&b.bottom>=-vh&&b.top<=vh*2){
+        const progress=clamp((vh-b.top)/(vh+b.height));
+        const entrance=easing(clamp((vh-b.top)/(vh*.58)));
+        const exit=easing(clamp((b.bottom-vh*.05)/(vh*.52)));
+        sec.style.setProperty("--chapter-progress",progress.toFixed(3));
+        sec.style.setProperty("--chapter-focus",Math.min(entrance,exit).toFixed(3));
+        sec.style.setProperty("--chapter-entry",entrance.toFixed(3));
+      }
+      const distance=b.top<=focusLine&&b.bottom>=focusLine?0:Math.min(Math.abs(b.top-focusLine),Math.abs(b.bottom-focusLine));
       if(distance<nearestDist){nearest=sec;nearestDist=distance;}
     }
-    document.querySelectorAll('nav a[href^="#"]').forEach(a=>{
+    for(const a of navLinks){
       const active=heroAlpha<.4&&nearest&&a.hash==="#"+nearest.id;
-      if(active)a.setAttribute("aria-current","location");else a.removeAttribute("aria-current");
-    });
+      if(active&&!a.hasAttribute("aria-current"))a.setAttribute("aria-current","location");
+      else if(!active&&a.hasAttribute("aria-current"))a.removeAttribute("aria-current");
+    }
   }
   function frame(now){
     queued=false;
+    if(paused||reduced.matches){updateAmbient();prev=0;return;}
     if(dirty)measure();
     updateAmbient();
-    if(reduced.matches){prev=0;return;}
-    const scroll=scrollY,vh=innerHeight,dt=prev?Math.min(50,now-prev):16;
+    const scroll=scrollY,vh=innerHeight,atBottom=scroll+vh>=document.documentElement.scrollHeight-12,dt=prev?Math.min(50,now-prev):16;
     prev=now;
     let active=false;
     for(const [el,s] of items){
       const rel=s.top-scroll;
+      if(rel>vh+180&&!s.settled&&s.p===0)continue;
       if(s.settled){
         // Re-entering from below the fold replays the camera reveal.
         if(rel>vh+180){s.settled=false;s.p=0;el.classList.remove("cine-settled");el.style.setProperty("--cine-progress","0");}
@@ -158,8 +159,8 @@
       const distance=Math.min(vh*.42,Math.max(150,180+s.height*.30));
       s.target=clamp((vh-rel-8-Math.abs(s.side)*13)/distance);
       // If scrolling directly to an anchor or tabbing, never hide its content.
-      if(rel<110||el.matches(":focus-within")||(scroll+vh>=document.documentElement.scrollHeight-12&&rel<vh))s.target=1;
-      s.p+=(s.target-s.p)*(1-Math.exp(-dt/165));
+      if(rel<110||el.matches(":focus-within")||(atBottom&&rel<vh))s.target=1;
+      s.p+=(s.target-s.p)*(1-Math.exp(-dt/90));
       if(Math.abs(s.target-s.p)<.006)s.p=s.target;
       const eased=easing(s.p);
       el.style.setProperty("--cine-progress",eased.toFixed(4));
@@ -170,7 +171,7 @@
   }
   function schedule(){if(!queued){queued=true;requestAnimationFrame(frame);}}
   function configure(){
-    root.classList.toggle("cinema-motion",!reduced.matches);
+    root.classList.toggle("cinema-motion",!paused&&!reduced.matches);
     if(reduced.matches)document.querySelectorAll(".cine-depth").forEach(el=>el.classList.add("cine-settled"));
     else {
       for(const [el,s] of items){
@@ -180,7 +181,7 @@
     }
     dirty=true;schedule();updateRain();
   }
-  window.addEventListener("scroll",schedule,{passive:true});
+  window.addEventListener("scroll",()=>{lastScroll=performance.now();schedule();},{passive:true});
   window.addEventListener("resize",()=>{resetRain();dirty=true;schedule();},{passive:true});
   reduced.addEventListener?.("change",configure);
   document.addEventListener("focusin",schedule);
