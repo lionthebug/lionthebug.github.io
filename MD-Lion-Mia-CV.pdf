@@ -1,5 +1,5 @@
 %PDF-1.4
-%XXXX ReportLab Generated PDF document (opensource)
+%“Œ‹ž ReportLab Generated PDF document (opensource)
 1 0 obj
 <<
 /F1 2 0 R /F2 3 0 R
@@ -17,213 +17,90 @@ endobj
 endobj
 4 0 obj
 <<
-/Contents 8 0 R /MediaBox [ 0 0 595.2756 841.8898 ] /Parent 7 0 R /Resources <<
-/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
->> /Rotate 0 /Trans <<
-
->> 
-  /Type /Page
+/A <<
+/S /URI /Type /Action /URI (mailto:lionthebug@gmail.com)
+>> /Border [ 0 0 0 ] /Rect [ 145.636 751.4898 242.3935 762.8898 ] /Subtype /Link /Type /Annot
 >>
 endobj
 5 0 obj
 <<
-/PageMode /UseNone /Pages 7 0 R /Type /Catalog
+/A <<
+/S /URI /Type /Action /URI (https://linkedin.com/in/lionthebug)
+>> /Border [ 0 0 0 ] /Rect [ 46 739.4898 155.2975 750.8898 ] /Subtype /Link /Type /Annot
 >>
 endobj
 6 0 obj
 <<
-/Author (MD Lion Mia) /CreationDate (D:20000101000000+00'00') /Creator (anonymous) /Keywords () /ModDate (D:20000101000000+00'00') /Producer (ReportLab PDF Library - \(opensource\)) 
-  /Subject (IT Support and Cybersecurity Resume) /Title (MD Lion Mia - Resume) /Trapped /False
+/A <<
+/S /URI /Type /Action /URI (https://github.com/lionthebug)
+>> /Border [ 0 0 0 ] /Rect [ 163.0495 739.4898 255.988 750.8898 ] /Subtype /Link /Type /Annot
 >>
 endobj
 7 0 obj
 <<
-/Count 1 /Kids [ 4 0 R ] /Type /Pages
+/A <<
+/S /URI /Type /Action /URI (https://lionthebug.github.io/)
+>> /Border [ 0 0 0 ] /Rect [ 263.74 739.4898 346.124 750.8898 ] /Subtype /Link /Type /Annot
 >>
 endobj
 8 0 obj
 <<
-/Length 7098
+/Annots [ 4 0 R 5 0 R 6 0 R 7 0 R ] /Contents 12 0 R /MediaBox [ 0 0 595.2756 841.8898 ] /Parent 11 0 R /Resources <<
+/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>> /Rotate 0 
+  /Trans <<
+
+>> /Type /Page
+>>
+endobj
+9 0 obj
+<<
+/PageMode /UseNone /Pages 11 0 R /Type /Catalog
+>>
+endobj
+10 0 obj
+<<
+/Author (MD Lion Mia) /CreationDate (D:20261226012153+06'00') /Creator (\(unspecified\)) /Keywords () /ModDate (D:20261226012153+06'00') /Producer (ReportLab PDF Library - \(opensource\)) 
+  /Subject (IT Support and Cybersecurity Resume) /Title (MD Lion Mia - Resume) /Trapped /False
+>>
+endobj
+11 0 obj
+<<
+/Count 1 /Kids [ 8 0 R ] /Type /Pages
+>>
+endobj
+12 0 obj
+<<
+/Filter [ /ASCII85Decode /FlateDecode ] /Length 2639
 >>
 stream
-1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
-BT /F2 25 Tf 30 TL ET
-.082353 .231373 .211765 rg
-BT 1 0 0 1 40 801.8898 Tm (MD LION MIA) Tj T* ET
-BT /F2 12 Tf 14.4 TL ET
-.152941 .231373 .231373 rg
-BT 1 0 0 1 40 774.8898 Tm (IT SUPPORT SPECIALIST | CYBERSECURITY) Tj T* ET
-BT /F1 10 Tf 12 TL ET
-.12549 .168627 .188235 rg
-BT 1 0 0 1 40 758.8898 Tm (Rangpur, Bangladesh | lionthebug@gmail.com) Tj T* ET
-BT /F1 10 Tf 12 TL ET
-.12549 .168627 .188235 rg
-BT 1 0 0 1 40 745.8898 Tm (linkedin.com/in/lionthebug | github.com/lionthebug | lionthebug.github.io) Tj T* ET
-BT /F2 11.2 Tf 13.44 TL ET
-.082353 .298039 .258824 rg
-BT 1 0 0 1 40 723.8898 Tm (PROFESSIONAL SUMMARY) Tj T* ET
-.658824 .752941 .733333 RG
-.55 w
-n 40 712.8898 m 555.2756 712.8898 l S
-BT /F1 10.8 Tf 12.96 TL ET
-.12549 .168627 .188235 rg
-BT 1 0 0 1 40 700.8898 Tm (IT Support Specialist with experience in Tier 1/2 help desk operations, endpoint and network) Tj T* ET
-BT /F1 10.8 Tf 12.96 TL ET
-.12549 .168627 .188235 rg
-BT 1 0 0 1 40 686.8898 Tm (troubleshooting, router configuration and hardware diagnostics. CSE student with hands-on cybersecurity) Tj T* ET
-BT /F1 10.8 Tf 12.96 TL ET
-.12549 .168627 .188235 rg
-BT 1 0 0 1 40 672.8898 Tm (and digital forensics lab development, programming and technical documentation experience.) Tj T* ET
-BT /F2 11.2 Tf 13.44 TL ET
-.082353 .298039 .258824 rg
-BT 1 0 0 1 40 651.8898 Tm (PROFESSIONAL EXPERIENCE) Tj T* ET
-.658824 .752941 .733333 RG
-.55 w
-n 40 640.8898 m 555.2756 640.8898 l S
-BT /F2 11 Tf 13.2 TL ET
-.12549 .168627 .188235 rg
-BT 1 0 0 1 40 628.8898 Tm (IT Support Specialist | Maya CyberWorld) Tj T* ET
-BT /F1 10.1 Tf 12.12 TL ET
-.262745 .356863 .352941 rg
-BT 1 0 0 1 40 614.8898 Tm (March 2021 - June 2023 | Remote / On-site) Tj T* ET
-BT /F1 10.7 Tf 12.84 TL ET
-.12549 .168627 .188235 rg
-BT 1 0 0 1 49 600.8898 Tm (- Resolved hardware, operating system and network incidents through Tier 1/2 support and SLA-driven) Tj T* ET
-BT /F1 10.7 Tf 12.84 TL ET
-.12549 .168627 .188235 rg
-BT 1 0 0 1 49 586.8898 Tm (ticketing workflows.) Tj T* ET
-BT /F1 10.7 Tf 12.84 TL ET
-.12549 .168627 .188235 rg
-BT 1 0 0 1 49 572.8898 Tm (- Configured routers, supported network deployments and monitored infrastructure.) Tj T* ET
-BT /F1 10.7 Tf 12.84 TL ET
-.12549 .168627 .188235 rg
-BT 1 0 0 1 49 558.8898 Tm (- Diagnosed hardware and application escalations; maintained asset inventory and documented) Tj T* ET
-BT /F1 10.7 Tf 12.84 TL ET
-.12549 .168627 .188235 rg
-BT 1 0 0 1 49 544.8898 Tm (troubleshooting.) Tj T* ET
-BT /F2 11.2 Tf 13.44 TL ET
-.082353 .298039 .258824 rg
-BT 1 0 0 1 40 523.8898 Tm (PROJECTS) Tj T* ET
-.658824 .752941 .733333 RG
-.55 w
-n 40 512.8898 m 555.2756 512.8898 l S
-BT /F2 10.8 Tf 12.96 TL ET
-.12549 .168627 .188235 rg
-BT 1 0 0 1 40 500.8898 Tm (The Silent Evidence v1.1 | Digital Forensics Training Lab \(2026\)) Tj T* ET
-BT /F1 10.8 Tf 12.96 TL ET
-.12549 .168627 .188235 rg
-BT 1 0 0 1 40 486.8898 Tm (Designed an isolated Ubuntu Server VM and fictional evidence environment; created 8 tasks, 14 questions) Tj T* ET
-BT /F1 10.8 Tf 12.96 TL ET
-.12549 .168627 .188235 rg
-BT 1 0 0 1 40 472.8898 Tm (and 7 flags. Tested all tasks and prepared deployment and reviewer documentation.) Tj T* ET
-BT /F2 10.8 Tf 12.96 TL ET
-.12549 .168627 .188235 rg
-BT 1 0 0 1 40 455.8898 Tm (Hospital Management System | Java, MySQL) Tj T* ET
-BT /F1 10.8 Tf 12.96 TL ET
-.12549 .168627 .188235 rg
-BT 1 0 0 1 40 441.8898 Tm (Developed a system for patient records, doctor schedules, appointments and billing with database) Tj T* ET
-BT /F1 10.8 Tf 12.96 TL ET
-.12549 .168627 .188235 rg
-BT 1 0 0 1 40 427.8898 Tm (integration.) Tj T* ET
-BT /F2 10.8 Tf 12.96 TL ET
-.12549 .168627 .188235 rg
-BT 1 0 0 1 40 410.8898 Tm (Online Quiz Application | Java Swing, MySQL) Tj T* ET
-BT /F1 10.8 Tf 12.96 TL ET
-.12549 .168627 .188235 rg
-BT 1 0 0 1 40 396.8898 Tm (Developed a desktop quiz application using MVC/DAO architecture and structured data handling.) Tj T* ET
-BT /F2 11.2 Tf 13.44 TL ET
-.082353 .298039 .258824 rg
-BT 1 0 0 1 40 372.8898 Tm (TECHNICAL SKILLS) Tj T* ET
-.658824 .752941 .733333 RG
-.55 w
-n 40 361.8898 m 555.2756 361.8898 l S
-BT /F1 10.8 Tf 12.96 TL ET
-.12549 .168627 .188235 rg
-BT 1 0 0 1 40 349.8898 Tm (IT Support: Tier 1/2 help desk, endpoint support, hardware diagnostics, router management, network) Tj T* ET
-BT /F1 10.8 Tf 12.96 TL ET
-.12549 .168627 .188235 rg
-BT 1 0 0 1 40 335.8898 Tm (deployment, OS troubleshooting, ticketing/PSA, SLA workflows.) Tj T* ET
-BT /F1 10.8 Tf 12.96 TL ET
-.12549 .168627 .188235 rg
-BT 1 0 0 1 40 321.8898 Tm (Security & Systems: Linux, Ubuntu Server, SSH, virtual machines, digital forensics, authentication log) Tj T* ET
-BT /F1 10.8 Tf 12.96 TL ET
-.12549 .168627 .188235 rg
-BT 1 0 0 1 40 307.8898 Tm (analysis, metadata and file integrity; network security coursework.) Tj T* ET
-BT /F1 10.8 Tf 12.96 TL ET
-.12549 .168627 .188235 rg
-BT 1 0 0 1 40 293.8898 Tm (Programming & Tools: C, C++, Java, Python, Flutter, Firebase, MySQL, Git/GitHub, HTML, CSS,) Tj T* ET
-BT /F1 10.8 Tf 12.96 TL ET
-.12549 .168627 .188235 rg
-BT 1 0 0 1 40 279.8898 Tm (JavaScript. Cloud learning: AWS S3, Azure.) Tj T* ET
-BT /F2 11.2 Tf 13.44 TL ET
-.082353 .298039 .258824 rg
-BT 1 0 0 1 40 258.8898 Tm (EDUCATION) Tj T* ET
-.658824 .752941 .733333 RG
-.55 w
-n 40 247.8898 m 555.2756 247.8898 l S
-BT /F2 10.5 Tf 12.6 TL ET
-.12549 .168627 .188235 rg
-BT 1 0 0 1 40 235.8898 Tm (B.Sc. in Computer Science and Engineering \(CSE\)) Tj T* ET
-BT /F1 10.2 Tf 12.24 TL ET
-.12549 .168627 .188235 rg
-BT 1 0 0 1 40 222.8898 Tm (Teesta University, Rangpur, Bangladesh | Expected graduation: 2028) Tj T* ET
-BT /F2 11.2 Tf 13.44 TL ET
-.082353 .298039 .258824 rg
-BT 1 0 0 1 40 202.8898 Tm (CERTIFICATIONS & ACHIEVEMENTS) Tj T* ET
-.658824 .752941 .733333 RG
-.55 w
-n 40 191.8898 m 555.2756 191.8898 l S
-BT /F1 10.8 Tf 12.96 TL ET
-.12549 .168627 .188235 rg
-BT 1 0 0 1 40 179.8898 Tm (Cisco Networking Academy: Ethical Hacker; CCNA: Enterprise Networking, Security and Automation) Tj T* ET
-BT /F1 10.8 Tf 12.96 TL ET
-.12549 .168627 .188235 rg
-BT 1 0 0 1 40 165.8898 Tm (\(course completion\); IT Customer Support Basics; Operating Systems Support; Network Support and) Tj T* ET
-BT /F1 10.8 Tf 12.96 TL ET
-.12549 .168627 .188235 rg
-BT 1 0 0 1 40 151.8898 Tm (Security \(2026\).) Tj T* ET
-BT /F1 10.8 Tf 12.96 TL ET
-.12549 .168627 .188235 rg
-BT 1 0 0 1 40 137.8898 Tm (TryHackMe: Gold League first place \(Dec 2026\); Capability Score 96. ICPC Asia Dhaka Regional:) Tj T* ET
-BT /F1 10.8 Tf 12.96 TL ET
-.12549 .168627 .188235 rg
-BT 1 0 0 1 40 123.8898 Tm (Honorable Mention \(2024 and 2025\); 2025 rank 253. Cisco Learn-A-Thon recognition \(2026\); UNESCO) Tj T* ET
-BT /F1 10.8 Tf 12.96 TL ET
-.12549 .168627 .188235 rg
-BT 1 0 0 1 40 109.8898 Tm (Ethics of AI \(2026\).) Tj T* ET
-BT /F2 11.2 Tf 13.44 TL ET
-.082353 .298039 .258824 rg
-BT 1 0 0 1 40 88.88976 Tm (LEADERSHIP) Tj T* ET
-.658824 .752941 .733333 RG
-.55 w
-n 40 77.88976 m 555.2756 77.88976 l S
-BT /F1 10.8 Tf 12.96 TL ET
-.12549 .168627 .188235 rg
-BT 1 0 0 1 40 65.88976 Tm (Coordinator, Tech Tribe Computer Club - led technical workshops and team projects.) Tj T* ET
- 
-endstream
+Gau0DgNM;l&q0LUe5I,C"#@H=LgLW-EZg-AOIT"qnk148Ta.:BW$Qf3b/^.>(,mV6N+^6&9"7FWg0M+%f5>\Dih*CQ&(^fj!F4OHTGnG)Jo59<"@M[1X$<f[m@@8cg5`-m:<10un:K6X2"aTO1rF#FD&ZjP`NgXk>iBGo4od4C`l/B@/@i:LaJE[I*Xi:;0oQ=m[h/H<_1-"*O8/H)ABR.Dq-mVsZfT?@Jh#C(Fns9,BY)`.)Mk<EFt=;6,qL'V6#@0`Im9K!B)"F[gd--Dn,mn;m[%-rk'QOpC_1uFl)a1TK)jkUZV#1[o4R!?&tBH&/N1LaiWGW`[LF0sAm4K+`&8j^+t^)]gu=fj6rY_r)lWP>R.2G/dWr+mmp]!nXG)%-M9L&oLb*/[MFK.Z;6O,CI6^`*gV[:#Hs+\DD.i;t>gTpg1L@U,h9jGJP>9``45/q$,fON+F/7Z72S&F,+3WCZ+rs.Jmd*S(!__jHHNY2Q))$KLdd2/#C?qP#0i:XQ[$G3h[L';7=,D6L%<g4M&7u;7`8L[*FN\B4mDIB8M#6#b<-tdW`S9cS=*p,60@H(t3VY$4)2Xd&i>E:<.EV-McIN[6rY4R'.Er](64,8pN#+M!+QUWh>8.ssYt.-C#\"j<(rAW#I#U(@Ebu7jhZJuW&P_h%l=qfk&t]dGI!W_3)%Y@,&t2&VCrMP@L_YhX;29*HVjX2dOg0990dTsH0?\kX6WRU98"S*rYY[SYjq,of)Y8'1iJs"8<E3hB>+/n!1>[8j:VGGs)nTE6#X`Ah^P4dM9=(0j;TI.C_tLO.1VP53"/^FFI"N$a&9)3s54^=ci1W&"O=OF5n7hU7O?h9R5I$#V%rWt>@9U^%ccOF'[5ua8;RgHdP(cO_RYHiI584Ehn'0#ML7qbR9:1A%bqlKQOHg+rW&;BH[LJ5)N?fctZ*1T]_R<'MR'S/Nqjt.Ka%mmrG)dm;Jk3A93nMt:@EWgFpX@2s9QGN>#uOOhGP5E+c9Le*<UCTIDLXcfV.TaG0HBph[C.)[Z[RmEgQnu+k3::Ig<J2(nT#T'>#]b[<9#nk/l`OsAAJn9!f)*s:tqu6_qTBM]1:DR*>E[oMDXkhn<kT3r3&0*]"Pqn%g![aX1K\b=\pQ=FdPq%HnSV[;9VIr0l1_M@E=?P7s1D5ct=,fQm6VBN5tTYW'8Nrb"HW"ArSkV?TIgdQr,^slL8N?*P\*hFm/MSkoo,KQpcrnL8Ffd'!fOOP'<:F3_[Qff9:4DElgr4\'ZmO:)@S&3?(\pBsp_D5<Q]h=pLUGK*#/8YS4tnWWq5O<?6fF.BkH!F%gSIKTi.ZoDO+YSlh9pGjh)S9.W4Ai.i1P#?%4-8h`nQs1@YW-2q)ljldu[7PMJr9lgr0S>^NnZC%YH?:^GB5a*VXpfUnX%VF?(@O(qKAbfVCJut&QA6M_TpiSSc<E`pD]p>1<!s.Si30@(I%dn8Me_pUU,08e=^6IEaMi0]a\\)DiSJ+;OX;h3"YR^,)IZ=C(`Ol]Z@"dFI^0a(l,NmO'^WDo`o-2ocOE](Mm"96-U&,Qn]fHsHj74h_KBEH(nn,;"?Y(`=gUO&]#aQ0P,U$(2PESN5bpOORnI9eKQJ_)#?B>brN8P7!ha7hXHE5at=GHG$6!8&sHW74<JqK(/39tfLoNj@+Hl?i`/!QT\puu['1r35TM:Ao%;A&G-#BD"hfU$hXr=`hAHq:1Ng3`ZZ`ag5L#k4i&*QR7tlE2t=B\`.DLo)oa-jQgX1PVaPLaV1j+i!ud0Ntu-rGnb%F-3I(NqQ?\rW]j9`o<:YW]IBt;Ua!]YD75Fl!XJ>3C.6h7#=?9RM:r1iFOk,=X4`JLH0f:_Bk2!=DBH[Pq^?dP_l$m;+5M&SSFsn8o`O!l-FEf3pgGSo5A\58Iu8`Ns5Cfh)(,#F'tJNn=S74r+Wae[XG4r(JT*A`@C%"OrQ3>,E.><BcMPAYC#(38DDF1FMk&Y.aK<b$M>iG=]PbuRJ?(>g,<^4-"Y]oh7HtgP>?='?#tISXY`aVCVBG.JFeH)ebi7--[V2`;g#PC_t(/fF8jTui`X!!Akg1mm+5`/9:LI+dLiub(^d9.kCJB\jH!Xh*q_n"M:ciGU$2,DT(AIE[$^+?)1,6o?ruu1,+Rg-g&l7/%.4<G5CBgd?+3&f5'\Ak>Wo!E:?Qkh?BQsrh)XbN$QMN=-:5F.L.Gcq6S-.OPdg>V-'Rc*:VmjkDSUD8h02C>Ufj-@<6<$-ot<jr`9S1`hCN6sTiTmlr=f[&WA0[i*o>`RqJ:A"3o(\A>9[q$%89YL,oAA&o1&*7\Cht!G)s_;3s7JJZ*_:CR"n>H#CH(Th$DikO%L9F9_2qF?,-aOfg[<26r.@l4c^g);R.]!\rTPGON&Q18:*1H&hV[dU]a2S9Xp/$N^BY?_03(HK%e#2]$M1N5]94p"D2bLbfkpJI@fqebi;'a7e.[r.YpABQ"#,NbNSL316S`#T;Df=VhWW$2nFtK%D*OpMhE)d:oNj'T'oEH@L:tRclN&/$Ks/0l3.C.d-LD<RGT)[/)rNL8&#+1['TGNZ$uXu[<4KU*gR?o4E^:`i=^PsT(ih[_2X@52":8R!=n7'U3^$%K37]O1da8LCUBi6&!USoI6lfVrucL+bQ~>endstream
 endobj
 xref
-0 9
+0 13
 0000000000 65535 f 
 0000000061 00000 n 
 0000000102 00000 n 
 0000000209 00000 n 
 0000000321 00000 n 
-0000000524 00000 n 
-0000000592 00000 n 
-0000000891 00000 n 
-0000000950 00000 n 
+0000000499 00000 n 
+0000000679 00000 n 
+0000000859 00000 n 
+0000001037 00000 n 
+0000001278 00000 n 
+0000001347 00000 n 
+0000001653 00000 n 
+0000001713 00000 n 
 trailer
 <<
 /ID 
-[<ec172f6900164d3d48c1b92fa6d7b236><ec172f6900164d3d48c1b92fa6d7b236>]
+[<66a6d1ad0884ceb1f76a048b851014c6><66a6d1ad0884ceb1f76a048b851014c6>]
 % ReportLab generated PDF document -- digest (opensource)
 
-/Info 6 0 R
-/Root 5 0 R
-/Size 9
+/Info 10 0 R
+/Root 9 0 R
+/Size 13
 >>
 startxref
-8099
+4444
 %%EOF
