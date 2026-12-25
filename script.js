@@ -1,5 +1,7 @@
 "use strict";
 const records=[
+  {id:"endpoint-security",group:"cisco",title:"Endpoint Security",issuer:"Cisco Networking Academy",date:"25 Dec 2026",kind:"Course completion",detail:"Offered by Networking Academy.",image:"credentials/endpoint-security.svg"},
+  {id:"network-defense",group:"cisco",title:"Network Defense",issuer:"Cisco Networking Academy",date:"25 Dec 2026",kind:"Course completion",detail:"Offered by Networking Academy.",image:"credentials/network-defense.svg"},
   {id:"ethical-hacker",group:"cisco",title:"Ethical Hacker",issuer:"Cisco Networking Academy",date:"14 Dec 2026",kind:"Course completion"},
   {id:"ccna-ensa",group:"cisco",title:"CCNA: Enterprise Networking, Security, and Automation",issuer:"Cisco Networking Academy",date:"11 Nov 2026",kind:"Course completion",detail:"Offered by October 6 University-ITPro. Course completion certificate, not the standalone CCNA certification exam credential."},
   {id:"icpc-2025-honorable",group:"icpc",title:"ICPC Asia Dhaka Regional 2025 — Honorable Mention",issuer:"ICPC",date:"20 Dec 2025",kind:"Certificate of Achievement",detail:"Teesta University · Honorable Mention"},
@@ -26,7 +28,7 @@ function matching(){
 }
 function card(record){
  const button=document.createElement("button");button.className="credential-card";button.type="button";button.setAttribute("aria-label","View "+record.title+", "+record.date);button.dataset.open=record.id;
- const visual=document.createElement("div");visual.className="cert-visual";const img=document.createElement("img");img.src="credentials/"+record.id+".jpg";img.alt="";img.loading="lazy";visual.append(img);
+ const visual=document.createElement("div");visual.className="cert-visual";const img=document.createElement("img");img.src=record.image||"credentials/"+record.id+".jpg";img.alt="";img.loading="lazy";visual.append(img);
  const body=document.createElement("div");body.className="cert-body";
  const line=document.createElement("div");line.className="cert-meta";const issuer=document.createElement("span");issuer.textContent=record.issuer;issuer.className="issuer "+record.group;const kind=document.createElement("span");kind.textContent=record.kind;line.append(issuer,kind);
  const h=document.createElement("h3");h.textContent=record.title;
@@ -45,7 +47,7 @@ search.addEventListener("input",render);
 more.addEventListener("click",()=>{expanded=!expanded;render();if(!expanded)document.getElementById("credentials").scrollIntoView({block:"start",behavior:"auto"});});
 const dialog=document.getElementById("credential-dialog");
 function showDialogRecord(){
- const r=records[activeIndex];const img=document.getElementById("dialog-img");img.src="credentials/"+r.id+".jpg";img.alt=r.title+" certificate";
+ const r=records[activeIndex];const img=document.getElementById("dialog-img");img.src=r.image||"credentials/"+r.id+".jpg";img.alt=r.title+" certificate";
  document.getElementById("dialog-issuer").textContent=r.issuer+" / "+r.kind;
  document.getElementById("dialog-title").textContent=r.title;
  document.getElementById("dialog-details").textContent=r.date+(r.detail?" · "+r.detail:"");
@@ -63,7 +65,7 @@ document.getElementById("next-cert").addEventListener("click",()=>{if(activeInde
 dialog.addEventListener("keydown",e=>{if(e.key==="ArrowLeft"&&activeIndex>0){activeIndex--;showDialogRecord();}else if(e.key==="ArrowRight"&&activeIndex<records.length-1){activeIndex++;showDialogRecord();}});
 render();
 const form=document.getElementById("terminal-form"),input=document.getElementById("command"),output=document.getElementById("terminal-output");
-const responses={help:"Portfolio commands: whoami, about, skills, credentials, achievements, projects, contact, clear",whoami:"MD. Lion Mia / lionthebug\nIT Support Specialist, cybersecurity learner, CTF enthusiast, competitive programmer · Bangladesh",about:"Passionate about IT support, ethical hacking, networking, cloud, programming and learning by doing.",skills:"IT support · Ethical hacking · Networking & security · Linux & systems · Cloud & AI · CTFs",credentials:"17 credential and award records: 9 Cisco, 4 Coursera, 4 ICPC.\nExplore the Credential Vault above.",achievements:"TryHackMe Capability Score — 96\nGold League — 1st place (TryHackMe, 21 Dec 2026)\nICPC Asia Dhaka Regionals 2024 & 2025 — Honorable Mention\nCisco Learn-A-Thon 2026 — Exceptional learning achievement",projects:"CTF Room Development · Hands-on Cyber Labs · From Pixels to Imagination",contact:"Email: lionthebug@gmail.com\nTryHackMe: lionthebug · https://tryhackme.com/p/lionthebug"};
+const responses={help:"Portfolio commands: whoami, about, skills, credentials, achievements, projects, contact, clear",whoami:"MD. Lion Mia / lionthebug\nIT Support Specialist, cybersecurity learner, CTF enthusiast, competitive programmer · Bangladesh",about:"Passionate about IT support, ethical hacking, networking, cloud, programming and learning by doing.",skills:"IT support · Ethical hacking · Networking & security · Linux & systems · Cloud & AI · CTFs",credentials:"19 credential and award records: 11 Cisco, 4 Coursera, 4 ICPC.\nExplore the Credential Vault above.",achievements:"TryHackMe Capability Score — 96\nGold League — 1st place (TryHackMe, 21 Dec 2026)\nICPC Asia Dhaka Regionals 2024 & 2025 — Honorable Mention\nCisco Learn-A-Thon 2026 — Exceptional learning achievement",projects:"CTF Room Development · Hands-on Cyber Labs · From Pixels to Imagination",contact:"Email: lionthebug@gmail.com\nTryHackMe: lionthebug · https://tryhackme.com/p/lionthebug"};
 function run(raw){const cmd=String(raw).trim();if(!cmd)return;if(cmd.toLowerCase()==="clear"){output.replaceChildren();input.value="";return;}const entry=document.createElement("div"),p=document.createElement("p"),result=document.createElement("p"),label=document.createElement("span");label.className="accent";label.textContent="visitor@lionthebug:~$ ";p.append(label,document.createTextNode(cmd));result.textContent=Object.hasOwn(responses,cmd.toLowerCase())?responses[cmd.toLowerCase()]:"Unknown portfolio command. Type help.";entry.append(p,result);output.append(entry);while(output.children.length>18)output.firstElementChild.remove();output.scrollTop=output.scrollHeight;input.value="";}
 form.addEventListener("submit",e=>{e.preventDefault();run(input.value);input.focus();});
 document.querySelectorAll("[data-command]").forEach(b=>b.addEventListener("click",()=>{run(b.dataset.command);input.focus();}));
