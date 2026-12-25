@@ -65,6 +65,64 @@ html{scroll-behavior:auto}
 @media(max-width:1180px){.header nav{max-height:calc(100dvh - 66px);overflow-y:auto}.header nav>a{gap:10px}.nav-action-icon{width:18px;height:18px;flex-basis:18px}}
 html.recruiter-mode .section:before{display:none!important}
 html.recruiter-mode .cine-depth{will-change:auto!important}
+
+/* Mobile parity: keep desktop content and actions, adapting only their layout. */
+@media (max-width:770px){
+ .wrap{width:calc(100% - 32px)}
+ .nav-wrap{gap:12px}
+ .menu-toggle{min-width:44px;min-height:44px;flex:0 0 auto}
+ .header nav{top:100%;max-height:calc(100dvh - 66px);overscroll-behavior:contain;padding:12px 16px 18px}
+ .header nav>a,.header nav .rain-toggle{min-height:46px;gap:10px}
+ .header nav .nav-connect{justify-content:flex-start}
+ .header nav .rain-toggle #rain-label{display:inline}
+ .hero-inner{padding-bottom:24px}
+ .hero-content,.contact-card>div:first-child,.career-card,.project-card,.globe-panel,.skill-panel{min-width:0}
+ .hero h1{font-size:clamp(50px,16vw,107px)}
+ .hero-lead{font-size:clamp(24px,5.8vw,32px)}
+ .hero-art,.hero-shade,.hero-scene:has(.mobile-proof) .hero-shade{height:clamp(340px,64vw,490px)}
+ .hero-shade,.hero-scene:has(.mobile-proof) .hero-shade{inset:0 0 auto;background:linear-gradient(0deg,#080d0b 0%,#080d0bbc 17%,#080d0b18 52%,transparent 85%)}
+ .hero-caption{position:static;display:flex;gap:7px;flex-wrap:wrap;font-size:10px;margin-top:18px}
+ .hero-ctas.career-actions,#contact .hero-ctas{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px;align-items:stretch}
+ .hero-ctas.career-actions .btn,#contact .hero-ctas .btn{width:100%;min-height:48px;padding:11px 9px;white-space:normal;font-size:12px;line-height:1.35}
+ .hero-ctas.career-actions .btn span,#contact .hero-ctas .btn span{overflow-wrap:normal}
+ .hero-stats{width:calc(100% - 32px)}
+ .section-heading .heading-note{max-width:100%}
+ .vault-meta{flex-wrap:wrap;align-items:center}
+ .vault-meta span:last-child{display:inline;letter-spacing:0;font-size:10px}
+ .search-box{min-width:0}
+ .filter,.globe-btn{min-height:44px}
+ .contact-card{padding:clamp(16px,5vw,28px);grid-template-columns:minmax(0,1fr);gap:14px}
+ .contact-card h2{overflow-wrap:anywhere}
+ .contact-email .email-link{max-width:100%}
+ html:not(.recruiter-mode) .contact-hologram{display:grid;width:100%;min-height:200px;justify-self:center}
+ .contact-hologram .holo-object{--model-size:175px}
+ .globe-panel,.skill-panel{padding:clamp(12px,4vw,20px)}
+ .globe-zoom button{width:44px;min-height:44px}
+ .project-metrics div,.stat,.cert-body{min-width:0}
+ .project-metrics span,.stat,.cert-foot,.event-tag{overflow-wrap:anywhere}
+}
+@media (max-width:420px){
+ .hero-inner{padding-top:250px}
+ .hero-art img{object-position:79% 15%}
+ .hero-scene-footer{flex-wrap:wrap}
+ .hero-scene-footer>span{display:inline;font-size:10px}
+ .achievements-grid{grid-template-columns:minmax(0,1fr)}
+ .gold-content{grid-template-columns:minmax(0,1fr);gap:12px}
+ .gold-number{flex-direction:row;align-items:baseline;gap:10px;border-right:0;border-bottom:1px solid #66532b;padding:0 0 12px}
+ .credential-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .contact-card .hero-ctas .btn{font-size:12px}
+ #contact .hero-ctas .btn:nth-child(2) span{overflow-wrap:anywhere}
+}
+@media (max-width:350px){
+ .brand{gap:8px;font-size:16px}
+ .brand-icon{width:38px;height:38px}
+ .hero h1{font-size:clamp(46px,16vw,56px)}
+ .hero-ctas.career-actions .btn,#contact .hero-ctas .btn{font-size:11px;padding-inline:6px;gap:5px}
+ #contact .hero-ctas{grid-template-columns:minmax(0,1fr)}
+ .credential-grid{grid-template-columns:minmax(0,1fr)}
+ .cert-visual{height:180px}
+ .project-metrics{grid-template-columns:minmax(0,1fr)}
+}
 </style>
 </head>
 <body>
