@@ -43,7 +43,7 @@ endobj
 endobj
 8 0 obj
 <<
-/Length 7077
+/Length 7098
 >>
 stream
 1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
@@ -163,10 +163,10 @@ BT 1 0 0 1 40 258.8898 Tm (EDUCATION) Tj T* ET
 n 40 247.8898 m 555.2756 247.8898 l S
 BT /F2 10.5 Tf 12.6 TL ET
 .12549 .168627 .188235 rg
-BT 1 0 0 1 40 235.8898 Tm (B.Sc. in Computer Science and Engineering \(CSE\) | Teesta University) Tj T* ET
+BT 1 0 0 1 40 235.8898 Tm (B.Sc. in Computer Science and Engineering \(CSE\)) Tj T* ET
 BT /F1 10.2 Tf 12.24 TL ET
 .12549 .168627 .188235 rg
-BT 1 0 0 1 40 222.8898 Tm (Expected graduation: 2028) Tj T* ET
+BT 1 0 0 1 40 222.8898 Tm (Teesta University, Rangpur, Bangladesh | Expected graduation: 2028) Tj T* ET
 BT /F2 11.2 Tf 13.44 TL ET
 .082353 .298039 .258824 rg
 BT 1 0 0 1 40 202.8898 Tm (CERTIFICATIONS & ACHIEVEMENTS) Tj T* ET
@@ -225,5 +225,5 @@ trailer
 /Size 9
 >>
 startxref
-8078
+8099
 %%EOF
