@@ -1,80 +1,229 @@
 %PDF-1.4
+%XXXX ReportLab Generated PDF document (opensource)
 1 0 obj
-<< /Type /Catalog /Pages 2 0 R >>
+<<
+/F1 2 0 R /F2 3 0 R
+>>
 endobj
 2 0 obj
-<< /Type /Pages /Count 1 /Kids [3 0 R] >>
+<<
+/BaseFont /Helvetica /Encoding /WinAnsiEncoding /Name /F1 /Subtype /Type1 /Type /Font
+>>
 endobj
 3 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 4 0 R /F2 5 0 R >> >> /Contents 6 0 R >>
+<<
+/BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding /Name /F2 /Subtype /Type1 /Type /Font
+>>
 endobj
 4 0 obj
-<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+<<
+/Contents 8 0 R /MediaBox [ 0 0 595.2756 841.8898 ] /Parent 7 0 R /Resources <<
+/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>> /Rotate 0 /Trans <<
+
+>> 
+  /Type /Page
+>>
 endobj
 5 0 obj
-<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+<<
+/PageMode /UseNone /Pages 7 0 R /Type /Catalog
+>>
 endobj
 6 0 obj
-<< /Length 4827 >>
+<<
+/Author (MD Lion Mia) /CreationDate (D:20000101000000+00'00') /Creator (anonymous) /Keywords () /ModDate (D:20000101000000+00'00') /Producer (ReportLab PDF Library - \(opensource\)) 
+  /Subject (IT Support and Cybersecurity Resume) /Title (MD Lion Mia - Resume) /Trapped /False
+>>
+endobj
+7 0 obj
+<<
+/Count 1 /Kids [ 4 0 R ] /Type /Pages
+>>
+endobj
+8 0 obj
+<<
+/Length 7077
+>>
 stream
-BT /F2 27 Tf 0.06 0.20 0.16 rg 1 0 0 1 45 787 Tm (MD. LION MIA) Tj ET
-BT /F2 11 Tf 0.15 0.20 0.23 rg 1 0 0 1 45 766 Tm (IT SUPPORT & CYBERSECURITY | EARLY-CAREER PROFILE) Tj ET
-BT /F1 10 Tf 0.15 0.20 0.23 rg 1 0 0 1 45 748 Tm (Bangladesh | lionthebug@gmail.com | lionthebug.github.io) Tj ET
-BT /F1 9 Tf 0.15 0.20 0.23 rg 1 0 0 1 45 733 Tm (GitHub: github.com/lionthebug | TryHackMe: tryhackme.com/p/lionthebug) Tj ET
-BT /F2 11 Tf 0.08 0.30 0.24 rg 1 0 0 1 45 709 Tm (PROFESSIONAL SUMMARY) Tj ET
-0.70 0.80 0.77 RG 0.6 w 45 702 m 550 702 l S
-BT /F1 10 Tf 0.15 0.20 0.23 rg 1 0 0 1 45 689 Tm (IT support and cybersecurity learner with practical experience in Linux lab setup,) Tj ET
-BT /F1 10 Tf 0.15 0.20 0.23 rg 1 0 0 1 45 675 Tm (network and system support learning, digital forensics exercises and technical) Tj ET
-BT /F1 10 Tf 0.15 0.20 0.23 rg 1 0 0 1 45 661 Tm (documentation. Interested in entry-level IT support and security opportunities.) Tj ET
-BT /F2 11 Tf 0.08 0.30 0.24 rg 1 0 0 1 45 638 Tm (EDUCATION) Tj ET
-0.70 0.80 0.77 RG 0.6 w 45 631 m 550 631 l S
-BT /F2 11 Tf 0.15 0.20 0.23 rg 1 0 0 1 45 618 Tm (Teesta University, Bangladesh) Tj ET
-BT /F1 10 Tf 0.15 0.20 0.23 rg 1 0 0 1 45 603 Tm (B.Sc. in Computer Science and Engineering \(CSE\) | Expected graduation: 2028) Tj ET
-BT /F2 11 Tf 0.08 0.30 0.24 rg 1 0 0 1 45 580 Tm (SELECTED PROJECTS & PRACTICAL EXPERIENCE) Tj ET
-0.70 0.80 0.77 RG 0.6 w 45 573 m 550 573 l S
-BT /F2 11 Tf 0.15 0.20 0.23 rg 1 0 0 1 45 560 Tm (The Silent Evidence v1.1 | Digital forensics training lab \(2026\)) Tj ET
-BT /F1 10 Tf 0.15 0.20 0.23 rg 1 0 0 1 45 545 Tm (- Designed and tested an isolated Ubuntu Server VM and fictional evidence.) Tj ET
-BT /F1 10 Tf 0.15 0.20 0.23 rg 1 0 0 1 45 531 Tm (- Created eight tasks and 14 questions covering metadata, logs, archives and) Tj ET
-BT /F1 10 Tf 0.15 0.20 0.23 rg 1 0 0 1 45 517 Tm (  evidence integrity. Prepared deployment, testing and reviewer documentation.) Tj ET
-BT /F1 10 Tf 0.15 0.20 0.23 rg 1 0 0 1 45 503 Tm (- Tested all tasks; official platform publication not claimed.) Tj ET
-BT /F2 11 Tf 0.15 0.20 0.23 rg 1 0 0 1 45 485 Tm (Personal portfolio | GitHub Pages \(2026\)) Tj ET
-BT /F1 10 Tf 0.15 0.20 0.23 rg 1 0 0 1 45 470 Tm (- Created a public technical portfolio with interactive credential records.) Tj ET
-BT /F1 10 Tf 0.15 0.20 0.23 rg 1 0 0 1 45 456 Tm (- HTML, CSS, JavaScript, GitHub Pages and responsive interface design.) Tj ET
-BT /F2 11 Tf 0.15 0.20 0.23 rg 1 0 0 1 45 438 Tm (Authorized cyber labs | Ongoing learning) Tj ET
-BT /F1 10 Tf 0.15 0.20 0.23 rg 1 0 0 1 45 423 Tm (- Practice security fundamentals and investigation in isolated lab environments.) Tj ET
-BT /F2 11 Tf 0.08 0.30 0.24 rg 1 0 0 1 45 399 Tm (TECHNICAL SKILLS & LEARNING) Tj ET
-0.70 0.80 0.77 RG 0.6 w 45 392 m 550 392 l S
-BT /F1 10 Tf 0.15 0.20 0.23 rg 1 0 0 1 45 379 Tm (Systems: Ubuntu Server, Linux CLI, SSH, VM setup, OS and customer support.) Tj ET
-BT /F1 10 Tf 0.15 0.20 0.23 rg 1 0 0 1 45 365 Tm (Networking: enterprise networking and security coursework; network fundamentals.) Tj ET
-BT /F1 10 Tf 0.15 0.20 0.23 rg 1 0 0 1 45 351 Tm (Forensics: metadata, authentication logs, archives and integrity verification.) Tj ET
-BT /F1 10 Tf 0.15 0.20 0.23 rg 1 0 0 1 45 337 Tm (Cloud: AWS S3 and Azure introductory project coursework.) Tj ET
-BT /F1 10 Tf 0.15 0.20 0.23 rg 1 0 0 1 45 323 Tm (Development: HTML, CSS, JavaScript, GitHub; competitive programming.) Tj ET
-BT /F2 11 Tf 0.08 0.30 0.24 rg 1 0 0 1 45 299 Tm (SELECTED CREDENTIALS & ACHIEVEMENTS) Tj ET
-0.70 0.80 0.77 RG 0.6 w 45 292 m 550 292 l S
-BT /F1 10 Tf 0.15 0.20 0.23 rg 1 0 0 1 45 279 Tm (Cisco Networking Academy - Ethical Hacker \(Dec 2026\); CCNA: Enterprise) Tj ET
-BT /F1 10 Tf 0.15 0.20 0.23 rg 1 0 0 1 45 265 Tm (Networking, Security and Automation \(Nov 2026; course completion\).) Tj ET
-BT /F1 10 Tf 0.15 0.20 0.23 rg 1 0 0 1 45 251 Tm (Cisco - Operating Systems Support; Network Support and Security \(Apr 2026\).) Tj ET
-BT /F1 10 Tf 0.15 0.20 0.23 rg 1 0 0 1 45 237 Tm (TryHackMe - Gold League first place \(Dec 2026\); Capability Score 96.) Tj ET
-BT /F1 10 Tf 0.15 0.20 0.23 rg 1 0 0 1 45 223 Tm (ICPC Asia Dhaka Regional - Honorable Mention \(2024 and 2025\).) Tj ET
-BT /F1 10 Tf 0.15 0.20 0.23 rg 1 0 0 1 45 209 Tm (Cisco Networking Academy Learn-A-Thon recognition \(Mar 2026\).) Tj ET
-BT /F2 11 Tf 0.08 0.30 0.24 rg 1 0 0 1 45 185 Tm (PORTFOLIO & CONTACT) Tj ET
-0.70 0.80 0.77 RG 0.6 w 45 178 m 550 178 l S
-BT /F1 10 Tf 0.15 0.20 0.23 rg 1 0 0 1 45 165 Tm (Additional credential evidence and projects: https://lionthebug.github.io/) Tj ET
-BT /F1 10 Tf 0.15 0.20 0.23 rg 1 0 0 1 45 151 Tm (Email: lionthebug@gmail.com) Tj ET
-BT /F1 9 Tf 0.35 0.40 0.40 rg 1 0 0 1 45 125 Tm (Prepared from documented projects and course records; no formal employment claimed.) Tj ET
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+BT /F2 25 Tf 30 TL ET
+.082353 .231373 .211765 rg
+BT 1 0 0 1 40 801.8898 Tm (MD LION MIA) Tj T* ET
+BT /F2 12 Tf 14.4 TL ET
+.152941 .231373 .231373 rg
+BT 1 0 0 1 40 774.8898 Tm (IT SUPPORT SPECIALIST | CYBERSECURITY) Tj T* ET
+BT /F1 10 Tf 12 TL ET
+.12549 .168627 .188235 rg
+BT 1 0 0 1 40 758.8898 Tm (Rangpur, Bangladesh | lionthebug@gmail.com) Tj T* ET
+BT /F1 10 Tf 12 TL ET
+.12549 .168627 .188235 rg
+BT 1 0 0 1 40 745.8898 Tm (linkedin.com/in/lionthebug | github.com/lionthebug | lionthebug.github.io) Tj T* ET
+BT /F2 11.2 Tf 13.44 TL ET
+.082353 .298039 .258824 rg
+BT 1 0 0 1 40 723.8898 Tm (PROFESSIONAL SUMMARY) Tj T* ET
+.658824 .752941 .733333 RG
+.55 w
+n 40 712.8898 m 555.2756 712.8898 l S
+BT /F1 10.8 Tf 12.96 TL ET
+.12549 .168627 .188235 rg
+BT 1 0 0 1 40 700.8898 Tm (IT Support Specialist with experience in Tier 1/2 help desk operations, endpoint and network) Tj T* ET
+BT /F1 10.8 Tf 12.96 TL ET
+.12549 .168627 .188235 rg
+BT 1 0 0 1 40 686.8898 Tm (troubleshooting, router configuration and hardware diagnostics. CSE student with hands-on cybersecurity) Tj T* ET
+BT /F1 10.8 Tf 12.96 TL ET
+.12549 .168627 .188235 rg
+BT 1 0 0 1 40 672.8898 Tm (and digital forensics lab development, programming and technical documentation experience.) Tj T* ET
+BT /F2 11.2 Tf 13.44 TL ET
+.082353 .298039 .258824 rg
+BT 1 0 0 1 40 651.8898 Tm (PROFESSIONAL EXPERIENCE) Tj T* ET
+.658824 .752941 .733333 RG
+.55 w
+n 40 640.8898 m 555.2756 640.8898 l S
+BT /F2 11 Tf 13.2 TL ET
+.12549 .168627 .188235 rg
+BT 1 0 0 1 40 628.8898 Tm (IT Support Specialist | Maya CyberWorld) Tj T* ET
+BT /F1 10.1 Tf 12.12 TL ET
+.262745 .356863 .352941 rg
+BT 1 0 0 1 40 614.8898 Tm (March 2021 - June 2023 | Remote / On-site) Tj T* ET
+BT /F1 10.7 Tf 12.84 TL ET
+.12549 .168627 .188235 rg
+BT 1 0 0 1 49 600.8898 Tm (- Resolved hardware, operating system and network incidents through Tier 1/2 support and SLA-driven) Tj T* ET
+BT /F1 10.7 Tf 12.84 TL ET
+.12549 .168627 .188235 rg
+BT 1 0 0 1 49 586.8898 Tm (ticketing workflows.) Tj T* ET
+BT /F1 10.7 Tf 12.84 TL ET
+.12549 .168627 .188235 rg
+BT 1 0 0 1 49 572.8898 Tm (- Configured routers, supported network deployments and monitored infrastructure.) Tj T* ET
+BT /F1 10.7 Tf 12.84 TL ET
+.12549 .168627 .188235 rg
+BT 1 0 0 1 49 558.8898 Tm (- Diagnosed hardware and application escalations; maintained asset inventory and documented) Tj T* ET
+BT /F1 10.7 Tf 12.84 TL ET
+.12549 .168627 .188235 rg
+BT 1 0 0 1 49 544.8898 Tm (troubleshooting.) Tj T* ET
+BT /F2 11.2 Tf 13.44 TL ET
+.082353 .298039 .258824 rg
+BT 1 0 0 1 40 523.8898 Tm (PROJECTS) Tj T* ET
+.658824 .752941 .733333 RG
+.55 w
+n 40 512.8898 m 555.2756 512.8898 l S
+BT /F2 10.8 Tf 12.96 TL ET
+.12549 .168627 .188235 rg
+BT 1 0 0 1 40 500.8898 Tm (The Silent Evidence v1.1 | Digital Forensics Training Lab \(2026\)) Tj T* ET
+BT /F1 10.8 Tf 12.96 TL ET
+.12549 .168627 .188235 rg
+BT 1 0 0 1 40 486.8898 Tm (Designed an isolated Ubuntu Server VM and fictional evidence environment; created 8 tasks, 14 questions) Tj T* ET
+BT /F1 10.8 Tf 12.96 TL ET
+.12549 .168627 .188235 rg
+BT 1 0 0 1 40 472.8898 Tm (and 7 flags. Tested all tasks and prepared deployment and reviewer documentation.) Tj T* ET
+BT /F2 10.8 Tf 12.96 TL ET
+.12549 .168627 .188235 rg
+BT 1 0 0 1 40 455.8898 Tm (Hospital Management System | Java, MySQL) Tj T* ET
+BT /F1 10.8 Tf 12.96 TL ET
+.12549 .168627 .188235 rg
+BT 1 0 0 1 40 441.8898 Tm (Developed a system for patient records, doctor schedules, appointments and billing with database) Tj T* ET
+BT /F1 10.8 Tf 12.96 TL ET
+.12549 .168627 .188235 rg
+BT 1 0 0 1 40 427.8898 Tm (integration.) Tj T* ET
+BT /F2 10.8 Tf 12.96 TL ET
+.12549 .168627 .188235 rg
+BT 1 0 0 1 40 410.8898 Tm (Online Quiz Application | Java Swing, MySQL) Tj T* ET
+BT /F1 10.8 Tf 12.96 TL ET
+.12549 .168627 .188235 rg
+BT 1 0 0 1 40 396.8898 Tm (Developed a desktop quiz application using MVC/DAO architecture and structured data handling.) Tj T* ET
+BT /F2 11.2 Tf 13.44 TL ET
+.082353 .298039 .258824 rg
+BT 1 0 0 1 40 372.8898 Tm (TECHNICAL SKILLS) Tj T* ET
+.658824 .752941 .733333 RG
+.55 w
+n 40 361.8898 m 555.2756 361.8898 l S
+BT /F1 10.8 Tf 12.96 TL ET
+.12549 .168627 .188235 rg
+BT 1 0 0 1 40 349.8898 Tm (IT Support: Tier 1/2 help desk, endpoint support, hardware diagnostics, router management, network) Tj T* ET
+BT /F1 10.8 Tf 12.96 TL ET
+.12549 .168627 .188235 rg
+BT 1 0 0 1 40 335.8898 Tm (deployment, OS troubleshooting, ticketing/PSA, SLA workflows.) Tj T* ET
+BT /F1 10.8 Tf 12.96 TL ET
+.12549 .168627 .188235 rg
+BT 1 0 0 1 40 321.8898 Tm (Security & Systems: Linux, Ubuntu Server, SSH, virtual machines, digital forensics, authentication log) Tj T* ET
+BT /F1 10.8 Tf 12.96 TL ET
+.12549 .168627 .188235 rg
+BT 1 0 0 1 40 307.8898 Tm (analysis, metadata and file integrity; network security coursework.) Tj T* ET
+BT /F1 10.8 Tf 12.96 TL ET
+.12549 .168627 .188235 rg
+BT 1 0 0 1 40 293.8898 Tm (Programming & Tools: C, C++, Java, Python, Flutter, Firebase, MySQL, Git/GitHub, HTML, CSS,) Tj T* ET
+BT /F1 10.8 Tf 12.96 TL ET
+.12549 .168627 .188235 rg
+BT 1 0 0 1 40 279.8898 Tm (JavaScript. Cloud learning: AWS S3, Azure.) Tj T* ET
+BT /F2 11.2 Tf 13.44 TL ET
+.082353 .298039 .258824 rg
+BT 1 0 0 1 40 258.8898 Tm (EDUCATION) Tj T* ET
+.658824 .752941 .733333 RG
+.55 w
+n 40 247.8898 m 555.2756 247.8898 l S
+BT /F2 10.5 Tf 12.6 TL ET
+.12549 .168627 .188235 rg
+BT 1 0 0 1 40 235.8898 Tm (B.Sc. in Computer Science and Engineering \(CSE\) | Teesta University) Tj T* ET
+BT /F1 10.2 Tf 12.24 TL ET
+.12549 .168627 .188235 rg
+BT 1 0 0 1 40 222.8898 Tm (Expected graduation: 2028) Tj T* ET
+BT /F2 11.2 Tf 13.44 TL ET
+.082353 .298039 .258824 rg
+BT 1 0 0 1 40 202.8898 Tm (CERTIFICATIONS & ACHIEVEMENTS) Tj T* ET
+.658824 .752941 .733333 RG
+.55 w
+n 40 191.8898 m 555.2756 191.8898 l S
+BT /F1 10.8 Tf 12.96 TL ET
+.12549 .168627 .188235 rg
+BT 1 0 0 1 40 179.8898 Tm (Cisco Networking Academy: Ethical Hacker; CCNA: Enterprise Networking, Security and Automation) Tj T* ET
+BT /F1 10.8 Tf 12.96 TL ET
+.12549 .168627 .188235 rg
+BT 1 0 0 1 40 165.8898 Tm (\(course completion\); IT Customer Support Basics; Operating Systems Support; Network Support and) Tj T* ET
+BT /F1 10.8 Tf 12.96 TL ET
+.12549 .168627 .188235 rg
+BT 1 0 0 1 40 151.8898 Tm (Security \(2026\).) Tj T* ET
+BT /F1 10.8 Tf 12.96 TL ET
+.12549 .168627 .188235 rg
+BT 1 0 0 1 40 137.8898 Tm (TryHackMe: Gold League first place \(Dec 2026\); Capability Score 96. ICPC Asia Dhaka Regional:) Tj T* ET
+BT /F1 10.8 Tf 12.96 TL ET
+.12549 .168627 .188235 rg
+BT 1 0 0 1 40 123.8898 Tm (Honorable Mention \(2024 and 2025\); 2025 rank 253. Cisco Learn-A-Thon recognition \(2026\); UNESCO) Tj T* ET
+BT /F1 10.8 Tf 12.96 TL ET
+.12549 .168627 .188235 rg
+BT 1 0 0 1 40 109.8898 Tm (Ethics of AI \(2026\).) Tj T* ET
+BT /F2 11.2 Tf 13.44 TL ET
+.082353 .298039 .258824 rg
+BT 1 0 0 1 40 88.88976 Tm (LEADERSHIP) Tj T* ET
+.658824 .752941 .733333 RG
+.55 w
+n 40 77.88976 m 555.2756 77.88976 l S
+BT /F1 10.8 Tf 12.96 TL ET
+.12549 .168627 .188235 rg
+BT 1 0 0 1 40 65.88976 Tm (Coordinator, Tech Tribe Computer Club - led technical workshops and team projects.) Tj T* ET
+ 
 endstream
 endobj
 xref
-0 7
+0 9
 0000000000 65535 f 
-0000000009 00000 n 
-0000000058 00000 n 
-0000000115 00000 n 
-0000000251 00000 n 
+0000000061 00000 n 
+0000000102 00000 n 
+0000000209 00000 n 
 0000000321 00000 n 
-0000000396 00000 n 
+0000000524 00000 n 
+0000000592 00000 n 
+0000000891 00000 n 
+0000000950 00000 n 
 trailer
-<< /Size 7 /Root 1 0 R >>
+<<
+/ID 
+[<ec172f6900164d3d48c1b92fa6d7b236><ec172f6900164d3d48c1b92fa6d7b236>]
+% ReportLab generated PDF document -- digest (opensource)
+
+/Info 6 0 R
+/Root 5 0 R
+/Size 9
+>>
 startxref
-5274
+8078
 %%EOF
