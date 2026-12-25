@@ -12,7 +12,15 @@
   const dot=cursor.querySelector(".holo-cursor-dot");
   const regions=[...document.querySelectorAll("header,main,footer")];
   let bootFrame=0,bootTimer=0,bootStart=0,bootActive=false,bootClosing=false,focusedBefore=null;
-  function recordIntro(){try{sessionStorage.setItem("lion-holo-intro-seen","1");}catch{}}
+  const introKey="lion-cinematic-welcome-v2";
+  function hasSeenIntro(){
+    try{if(localStorage.getItem(introKey)==="1")return true;}catch{}
+    try{return sessionStorage.getItem(introKey)==="1";}catch{return false;}
+  }
+  function recordIntro(){
+    try{localStorage.setItem(introKey,"1");}catch{}
+    try{sessionStorage.setItem(introKey,"1");}catch{}
+  }
   function endBoot(immediate=false){
     if(!bootActive)return;
     if(bootFrame)cancelAnimationFrame(bootFrame);bootFrame=0;
@@ -63,7 +71,7 @@
   function updateReplay(){replay.hidden=reduced.matches; if(reduced.matches&&bootActive)endBoot(true);}
   reduced.addEventListener?.("change",updateReplay);
   updateReplay();
-  if(root.classList.contains("booting"))beginBoot();
+  if(!reduced.matches&&!root.classList.contains("rain-paused")&&!hasSeenIntro())beginBoot();
 
   // The dot marks the actual pointer; the outer crosshair is spring-damped.
   // Native pointer stays available in text fields and the modal certificate viewer.

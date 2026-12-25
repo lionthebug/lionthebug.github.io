@@ -15,7 +15,7 @@
   const clamp = (x)=>Math.max(0,Math.min(1,x));
   const easing = x=>x*x*(3-2*x);
   let paused = false;
-  try { paused=localStorage.getItem("lion-rain-paused")==="true"; } catch {}
+  try { paused=localStorage.getItem("lion-portfolio-mode-v2")==="true"; } catch {}
   let cols=[],w=0,h=0,ratio=1,rainFrame=0,last=0,heroAlpha=0,lastScroll=0;
   function resetRain(){
     w=innerWidth; h=innerHeight; ratio=Math.min(devicePixelRatio||1,1);
@@ -77,7 +77,7 @@
     if(paused||reduced.matches)ctx?.clearRect(0,0,w,h);
   }
   toggle.addEventListener("click",()=>{
-    paused=!paused;try{localStorage.setItem("lion-rain-paused",String(paused));}catch{}configure();
+    paused=!paused;try{localStorage.setItem("lion-portfolio-mode-v2",String(paused));}catch{}configure();
   });
   document.addEventListener("visibilitychange",updateRain);
   if(ctx)resetRain();
