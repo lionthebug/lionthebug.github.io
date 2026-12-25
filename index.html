@@ -15,6 +15,7 @@
 <meta property="og:image" content="https://lionthebug.github.io/cinematic-hero.png"/>
 <meta name="twitter:card" content="summary_large_image"/>
 <meta name="robots" content="index,follow"/>
+<script>try{if(matchMedia("(prefers-reduced-motion: reduce)").matches||localStorage.getItem("lion-rain-paused")!=="false")document.documentElement.classList.add("rain-paused","recruiter-mode")}catch{document.documentElement.classList.add("rain-paused","recruiter-mode")}</script>
 <link rel="stylesheet" href="style.css"/>
 <link rel="icon" href="favicon.svg?v=lb" type="image/svg+xml"/>
 <style>
@@ -47,6 +48,23 @@ html.recruiter-mode{scroll-behavior:auto!important}html.recruiter-mode .matrix-w
 
 /* Keep the simplified LB monogram legible within its existing badge. */
 .header .brand-icon{letter-spacing:-.04em}
+
+/* Responsive navigation icons and lightweight, native scrolling. */
+html{scroll-behavior:auto}
+.header{background:#080f0bee;backdrop-filter:none;-webkit-backdrop-filter:none}
+.secondary{backdrop-filter:none;-webkit-backdrop-filter:none}
+.header nav>a{display:inline-flex;align-items:center;gap:7px}
+.nav-action-icon{width:16px;height:16px;flex:0 0 16px;display:block}
+.header nav .nav-connect{justify-content:center}
+.motion-3d .hero-story{height:calc(100svh - var(--nav-height) + 300px)}
+@media(min-width:1181px){.header nav{gap:14px}.nav-wrap{gap:16px}}
+@media(min-width:961px) and (max-width:1180px){
+ .nav-wrap{height:66px}.header nav{display:none;position:absolute;top:100%;left:0;right:0;background:#071711f7;padding:12px 25px 18px;flex-direction:column;align-items:stretch;gap:4px;border-bottom:1px solid #58a27d55}
+ .header nav.open{display:flex}.menu-toggle{display:block}.header nav>a{padding:12px 10px;font-size:14px}.header nav .nav-connect{margin-top:6px}.rain-toggle{align-self:stretch;min-height:39px;margin-top:5px}.rain-toggle #rain-label{display:inline}
+}
+@media(max-width:1180px){.header nav{max-height:calc(100dvh - 66px);overflow-y:auto}.header nav>a{gap:10px}.nav-action-icon{width:18px;height:18px;flex-basis:18px}}
+html.recruiter-mode .section:before{display:none!important}
+html.recruiter-mode .cine-depth{will-change:auto!important}
 </style>
 </head>
 <body>
@@ -58,7 +76,7 @@ html.recruiter-mode{scroll-behavior:auto!important}html.recruiter-mode .matrix-w
 <header class="header"><div class="scroll-meter" aria-hidden="true"></div><div class="wrap nav-wrap">
 <a class="brand" href="#home" aria-label="LIONTHEBUG home"><span class="brand-icon">LB</span><span>LION<span class="accent">THEBUG</span><small>MD. LION MIA</small></span></a>
 <button class="menu-toggle" type="button" aria-label="Toggle navigation" aria-expanded="false">☰</button>
-<nav aria-label="Main navigation"><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#tools">Skills</a><a href="#credentials">Credentials</a><a href="#achievements">Achievements</a><a class="nav-connect" href="#contact">Connect</a><button class="rain-toggle" id="rain-toggle" type="button" aria-pressed="false" title="Switch to recruiter mode"><span class="rain-icon" aria-hidden="true">Ⅱ</span><span id="rain-label">Recruiter mode</span></button></nav>
+<nav aria-label="Main navigation"><a href="#experience"><svg class="nav-action-icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2M3 13h18m-11 0v2h4v-2"/></svg><span>Experience</span></a><a href="#projects"><svg class="nav-action-icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 18V6a2 2 0 0 1 2-2h4l2 3h8a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2Z"/><path d="M3 11h18"/></svg><span>Projects</span></a><a href="#tools"><svg class="nav-action-icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m8 6-5 6 5 6m8-12 5 6-5 6m-2-15-4 18"/></svg><span>Skills</span></a><a href="#credentials"><svg class="nav-action-icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="3" width="16" height="14" rx="2"/><path d="M8 7h8M8 10h6"/><circle cx="12" cy="15" r="3"/><path d="m10 18-1 3 3-1 3 1-1-3"/></svg><span>Credentials</span></a><a href="#achievements"><svg class="nav-action-icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8 21h8m-4-4v4M8 4H5v4a4 4 0 0 0 4 4m7-8h3v4a4 4 0 0 1-4 4M8 3h8v8a4 4 0 0 1-8 0Z"/></svg><span>Achievements</span></a><a class="nav-connect" href="#contact"><svg class="nav-action-icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg><span>Connect</span></a><button class="rain-toggle" id="rain-toggle" type="button" aria-pressed="false" title="Switch to recruiter mode"><span class="rain-icon" aria-hidden="true">Ⅱ</span><span id="rain-label">Recruiter mode</span></button></nav>
 </div></header>
 <main id="home">
 <section class="hero"><div class="hero-story"><div class="hero-scene">
@@ -174,9 +192,9 @@ html.recruiter-mode{scroll-behavior:auto!important}html.recruiter-mode .matrix-w
 </main>
 <footer><div class="wrap footer-inner"><div><strong>LION<span class="accent">THEBUG</span></strong><p>MD. Lion Mia · Bangladesh</p></div><span>Built with curiosity. Secured with ethics.</span><div class="footer-actions"><button type="button" class="replay-intro" id="replay-intro">Replay intro</button><a href="#home">Back to top</a></div></div></footer>
 <dialog id="credential-dialog" aria-label="Credential details"><div class="dialog-header"><span class="eyebrow accent">CREDENTIAL ARCHIVE</span><button class="dialog-close" type="button" aria-label="Close credential">×</button></div><div class="dialog-scroll"><img id="dialog-img" alt=""/><div class="dialog-info"><div><span id="dialog-issuer" class="eyebrow"></span><h2 id="dialog-title"></h2><p id="dialog-details"></p></div><a class="btn primary" id="dialog-verify" href="" target="_blank" rel="noopener noreferrer" hidden>Verify on Coursera</a></div></div><div class="dialog-nav"><button class="btn secondary" id="prev-cert">Previous</button><span id="dialog-index"></span><button class="btn secondary" id="next-cert">Next</button></div></dialog>
-<script src="script.js" defer></script>
-<script src="cinema.js" defer></script>
-<script src="particles.js" defer></script>
+<script src="script.js?v=scroll-2" defer></script>
+<script src="cinema.js?v=scroll-2" defer></script>
+<script src="particles.js?v=scroll-2" defer></script>
 <script src="hologram.js" defer></script>
 <script src="globe.js" defer></script>
 <script>
