@@ -42,7 +42,7 @@ function render(){
 }
 document.querySelectorAll("[data-filter]").forEach(button=>button.addEventListener("click",()=>{filter=button.dataset.filter;expanded=false;document.querySelectorAll("[data-filter]").forEach(b=>{const yes=b===button;b.classList.toggle("active",yes);b.setAttribute("aria-pressed",String(yes))});render();}));
 search.addEventListener("input",render);
-more.addEventListener("click",()=>{expanded=!expanded;render();if(!expanded)document.getElementById("credentials").scrollIntoView({block:"start",behavior:"smooth"});});
+more.addEventListener("click",()=>{expanded=!expanded;render();if(!expanded)document.getElementById("credentials").scrollIntoView({block:"start",behavior:"auto"});});
 const dialog=document.getElementById("credential-dialog");
 function showDialogRecord(){
  const r=records[activeIndex];const img=document.getElementById("dialog-img");img.src="credentials/"+r.id+".jpg";img.alt=r.title+" certificate";
@@ -75,10 +75,12 @@ document.getElementById("copy-handle").addEventListener("click",async()=>{const 
 const motionPref=window.matchMedia("(prefers-reduced-motion: reduce)"),desktopMotion=window.matchMedia("(min-width: 771px) and (min-height: 620px)");
 const scene=document.querySelector(".hero-scene"),story=document.querySelector(".hero-story"),proof=document.querySelector(".proof-scene"),root=document.documentElement,header=document.querySelector(".header");
 let frameQueued=false,storyTarget=0,storyCurrent=0,pxTarget=0,pyTarget=0,pxCurrent=0,pyCurrent=0,frameTime=0;
+const scrollMeter=document.querySelector(".scroll-meter");
+const fastScroll=()=>motionPref.matches||root.classList.contains("rain-paused");
 const clamp=(n,min=0,max=1)=>Math.max(min,Math.min(max,n));
 const smooth=(a,b,p)=>{let x=clamp((p-a)/(b-a));return x*x*(3-2*x);};
 function configureMotion(){
- const enabled=!motionPref.matches,full=enabled&&desktopMotion.matches;
+ const enabled=!fastScroll(),full=enabled&&desktopMotion.matches;
  root.classList.toggle("motion-3d",full);
  proof.classList.toggle("mobile-proof",enabled&&!desktopMotion.matches&&matchMedia("(max-width: 770px)").matches);
  if(!enabled){storyCurrent=storyTarget=0;pxCurrent=pyCurrent=pxTarget=pyTarget=0;}
@@ -86,7 +88,8 @@ function configureMotion(){
 }
 function captureScroll(){
  const page=document.documentElement,scroll=window.scrollY,total=Math.max(1,page.scrollHeight-window.innerHeight);
- root.style.setProperty("--page-progress",clamp(scroll/total).toFixed(4));
+ if(scrollMeter)scrollMeter.style.transform=`scaleX(${clamp(scroll/total).toFixed(4)})`;
+ if(fastScroll())return;
  if(root.classList.contains("motion-3d")){
    const bounds=story.getBoundingClientRect(),travel=Math.max(1,story.offsetHeight-scene.offsetHeight);
    storyTarget=clamp((header.offsetHeight-bounds.top)/travel);
@@ -95,8 +98,8 @@ function captureScroll(){
  }
 }
 function animateScene(now){
- frameQueued=false;captureScroll();const d=frameTime?Math.min(48,now-frameTime):16;frameTime=now;
- const lerp=1-Math.exp(-d/100),move=1-Math.exp(-d/140);
+ frameQueued=false;captureScroll();if(fastScroll()){frameTime=0;return;}const d=frameTime?Math.min(48,now-frameTime):16;frameTime=now;
+ const lerp=1-Math.exp(-d/65),move=1-Math.exp(-d/100);
  storyCurrent+= (storyTarget-storyCurrent)*lerp;
  pxCurrent+=(pxTarget-pxCurrent)*move;pyCurrent+=(pyTarget-pyCurrent)*move;
  if(Math.abs(storyTarget-storyCurrent)<.0006)storyCurrent=storyTarget;
@@ -128,12 +131,13 @@ function animateScene(now){
 function scheduleScene(){if(!frameQueued){frameQueued=true;requestAnimationFrame(animateScene)}}
 window.addEventListener("scroll",scheduleScene,{passive:true});window.addEventListener("resize",configureMotion,{passive:true});
 motionPref.addEventListener?.("change",configureMotion);desktopMotion.addEventListener?.("change",configureMotion);
+let wasFast=fastScroll();new MutationObserver(()=>{const next=fastScroll();if(next!==wasFast){wasFast=next;configureMotion();}}).observe(root,{attributes:true,attributeFilter:["class"]});
 configureMotion();
 // Cinematic section reveals are managed by cinema.js; this class controls the hero entrance.
 root.classList.toggle("motion-enabled", !motionPref.matches);
 motionPref.addEventListener?.("change",()=>root.classList.toggle("motion-enabled",!motionPref.matches));
 if(scene&&window.matchMedia("(pointer:fine)").matches){
- scene.addEventListener("pointermove",e=>{if(motionPref.matches)return;const r=scene.getBoundingClientRect();pxTarget=clamp((e.clientX-r.left-r.width/2)/r.width*-18,-9,9);pyTarget=clamp((e.clientY-r.top-r.height/2)/r.height*-18,-9,9);scheduleScene()},{passive:true});
+ scene.addEventListener("pointermove",e=>{if(fastScroll())return;const r=scene.getBoundingClientRect();pxTarget=clamp((e.clientX-r.left-r.width/2)/r.width*-18,-9,9);pyTarget=clamp((e.clientY-r.top-r.height/2)/r.height*-18,-9,9);scheduleScene()},{passive:true});
  scene.addEventListener("pointerleave",()=>{pxTarget=pyTarget=0;scheduleScene()},{passive:true});
 }
 
@@ -142,7 +146,7 @@ scrollCue.addEventListener("click",event=>{
  if(root.classList.contains("motion-3d")&&storyTarget<.85){
    event.preventDefault();const travel=story.offsetHeight-scene.offsetHeight;
    const top=window.scrollY+story.getBoundingClientRect().top-header.offsetHeight+travel*.92;
-   window.scrollTo({top:Math.max(0,top),behavior:"smooth"});
+   window.scrollTo({top:Math.max(0,top),behavior:"auto"});
  }
 });
 // Gentle perspective tilt on interactive cards, without changing their hit target.
@@ -150,7 +154,7 @@ let tiltedCard=null;
 function resetTilt(){if(tiltedCard){tiltedCard.style.removeProperty("--tilt-x");tiltedCard.style.removeProperty("--tilt-y");tiltedCard.style.removeProperty("--light-x");tiltedCard.style.removeProperty("--light-y");tiltedCard=null;}}
 if(window.matchMedia("(pointer:fine)").matches){
  document.addEventListener("pointermove",e=>{
-   if(motionPref.matches){resetTilt();return;}
+   if(fastScroll()){resetTilt();return;}
    const card=e.target.closest?.(".credential-card, .project-card, .achievement-card, .gold-card, .focus-grid article, .profile-terminal, .contact-card");
    if(card!==tiltedCard){resetTilt();tiltedCard=card||null;}
    if(tiltedCard){const r=tiltedCard.getBoundingClientRect();const x=clamp((e.clientX-r.left)/r.width-.5,-.5,.5),y=clamp((e.clientY-r.top)/r.height-.5,-.5,.5);tiltedCard.style.setProperty("--tilt-x",(-y*7).toFixed(2)+"deg");tiltedCard.style.setProperty("--tilt-y",(x*7).toFixed(2)+"deg");tiltedCard.style.setProperty("--light-x",((x+.5)*100).toFixed(1)+"%");tiltedCard.style.setProperty("--light-y",((y+.5)*100).toFixed(1)+"%");}
