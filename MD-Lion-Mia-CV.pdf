@@ -15,7 +15,7 @@ endobj
 << /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
 endobj
 6 0 obj
-<< /Length 4804 >>
+<< /Length 4827 >>
 stream
 BT /F2 27 Tf 0.06 0.20 0.16 rg 1 0 0 1 45 787 Tm (MD. LION MIA) Tj ET
 BT /F2 11 Tf 0.15 0.20 0.23 rg 1 0 0 1 45 766 Tm (IT SUPPORT & CYBERSECURITY | EARLY-CAREER PROFILE) Tj ET
@@ -29,7 +29,7 @@ BT /F1 10 Tf 0.15 0.20 0.23 rg 1 0 0 1 45 661 Tm (documentation. Interested in e
 BT /F2 11 Tf 0.08 0.30 0.24 rg 1 0 0 1 45 638 Tm (EDUCATION) Tj ET
 0.70 0.80 0.77 RG 0.6 w 45 631 m 550 631 l S
 BT /F2 11 Tf 0.15 0.20 0.23 rg 1 0 0 1 45 618 Tm (Teesta University, Bangladesh) Tj ET
-BT /F1 10 Tf 0.15 0.20 0.23 rg 1 0 0 1 45 603 Tm (Department of Computer Science and Engineering \(CSE\)) Tj ET
+BT /F1 10 Tf 0.15 0.20 0.23 rg 1 0 0 1 45 603 Tm (B.Sc. in Computer Science and Engineering \(CSE\) | Expected graduation: 2028) Tj ET
 BT /F2 11 Tf 0.08 0.30 0.24 rg 1 0 0 1 45 580 Tm (SELECTED PROJECTS & PRACTICAL EXPERIENCE) Tj ET
 0.70 0.80 0.77 RG 0.6 w 45 573 m 550 573 l S
 BT /F2 11 Tf 0.15 0.20 0.23 rg 1 0 0 1 45 560 Tm (The Silent Evidence v1.1 | Digital forensics training lab \(2026\)) Tj ET
@@ -76,5 +76,5 @@ xref
 trailer
 << /Size 7 /Root 1 0 R >>
 startxref
-5251
+5274
 %%EOF
